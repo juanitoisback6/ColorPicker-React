@@ -1,0 +1,28 @@
+ *{
+ 
+  box-sizing: border-box;
+ }
+ 
+ .color-list{
+ 
+  display: flex;
+  margin: 20px;
+ }
+
+ .color-item{
+  height: 100px;
+  width: 100px;
+  margin: 20px;
+ }
+
+.color-item.focused{
+transform: scale(1.1);
+ }
+
+ .color-code{
+  color: white;
+ }
+
+ .focused{
+  transform: scale(1.1);
+ }
